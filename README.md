@@ -1,0 +1,1 @@
+# Minor Project: Gaussian GAN\n\nA Conditional GAN (cGAN) for generating Gaussian images based on specific parameters (amplitude, sigma_x, sigma_y). This project was part of a Minor Project on image processing and generation.

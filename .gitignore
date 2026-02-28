@@ -1,0 +1,1 @@
+venv/\n__pycache__/\n.DS_Store\ngaussian_dataset/\ngaussian_gan_128_dataset/\nposition_gan_data/\n*.h5\n*.pkl\n*.weights.h5\nmodel_weights/\nsaved_models/\ngaussian_gan_models/
